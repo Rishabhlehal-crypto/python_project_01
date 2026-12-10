@@ -1,6 +1,8 @@
 from pathlib import Path
 
+
 def create_student_profile(name, student_id, dept):
+
     if not name.strip() or not student_id.strip():
         raise ValueError("Name and Student ID cannot be empty.")
 
